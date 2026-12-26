@@ -33,12 +33,11 @@ Protected routes require a JWT in the `Authorization: Bearer <token>` header.
 ## Tech Stack
 
 - Node.js
-- Express
-- MySQL
-- Redis Pub/Sub
+- Express 5
+- MySQL (`mysql2`)
+- Redis (`redis`)
 - Socket.IO
-- JSON Web Tokens (JWT)
-- bcrypt
-- dotenv
-- HTML, CSS, and JavaScript
-- Talend API Tester
+- `jsonwebtoken`
+- `bcryptjs`
+- `dotenv`
+- `cors`
